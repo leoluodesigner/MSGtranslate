@@ -1,0 +1,46 @@
+{
+  "name": "MasterGo 设计翻译 3.0",
+  "id": 189266073248300,
+  "version": "3.0.0",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": [
+    "mastergo"
+  ],
+  "permissions": [
+    "currentuser",
+    "activeuser",
+    "nodeaccess",
+    "clipboard",
+    "fontaccess",
+    "fileaccess"
+  ],
+  "menu": [
+    {
+      "name": "打开插件面板",
+      "command": "start-mcp"
+    }
+  ],
+  "networkAccess": {
+    "allowedDomains": [
+      "https://google.com",
+      "https://www.volcengine.com",
+      "http://localhost:8787",
+      "http://127.0.0.1:8787",
+      "ws://localhost:9509",
+      "ws://127.0.0.1:9509"
+    ],
+    "devAllowedDomains": [
+      "http://localhost:9509",
+      "ws://localhost:9509",
+      "http://127.0.0.1:9509",
+      "ws://127.0.0.1:9509",
+      "http://localhost:8787",
+      "http://127.0.0.1:8787"
+    ]
+  },
+  "documentAccess": "dynamic-page",
+  "enableProposedApi": true,
+  "enablePrivatePluginApi": true
+}
